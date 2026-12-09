@@ -9,6 +9,7 @@ date: 2023-01-02
 venue: "NeurIPS"
 display_venue: "NeurIPS"
 paperurl: "http://proceedings.neurips.cc/paper_files/paper/2023/file/d61819e9b4a607b8448de762235148c4-Paper-Conference.pdf"
+codeurl: "https://github.com/nigelyaoj/policy-space-diversity-psro"
 authors: "<strong>Jian Yao*</strong>, Weiming Liu*, Haobo Fu*, Yaodong Yang, Stephen McAleer, Qiang Fu, Wei Yang"
 citation: "Yao, J.*, Liu, W.*, Fu, H.*, et al. (2023). &quot;Policy Space Diversity for Non-Transitive Games.&quot; <i>NeurIPS 2023</i>."
 ---

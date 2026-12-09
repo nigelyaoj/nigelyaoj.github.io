@@ -10,6 +10,7 @@ venue: "NeurIPS"
 display_venue: "NeurIPS"
 highlight: "Spotlight"
 paperurl: "https://proceedings.neurips.cc/paper_files/paper/2022/file/29171e32e652ac40244e96bb8529cb44-Paper-Conference.pdf"
+codeurl: "https://github.com/nigelyaoj/self-supervised-amodal-video-object-segmentation"
 authors: "<strong>Jian Yao</strong>, Yuxin Hong, Chiyu Wang, Tianjun Xiao, Tong He, Francesco Locatello, David Wipf, et al."
 citation: "Yao, J., Hong, Y., Wang, C., et al. (2022). &quot;Self-supervised Amodal Video Object Segmentation.&quot; <i>NeurIPS 2022 Spotlight</i>."
 ---

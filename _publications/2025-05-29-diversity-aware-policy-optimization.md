@@ -10,6 +10,7 @@ venue: "NeurIPS"
 display_venue: "NeurIPS"
 highlight: "Spotlight"
 paperurl: "https://proceedings.neurips.cc/paper_files/paper/2025/file/8808b4c72d5ade9bbcf9270ac6411314-Paper-Conference.pdf"
+codeurl: "https://github.com/nigelyaoj/R1_zero_Div"
 authors: "<strong>Jian Yao</strong>, Ran Cheng, Xingyu Wu, Jibin Wu, KC Tan"
 citation: "Yao, J., Cheng, R., Wu, X., et al. (2025). &quot;Diversity-Aware Policy Optimization for Large Language Model Reasoning.&quot; <i>NeurIPS 2025 Spotlight</i>."
 ---
