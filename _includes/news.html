@@ -1,0 +1,12 @@
+<section class="news-section" lang="en" aria-labelledby="news">
+  <h2 id="news">News</h2>
+  <ul class="news-list">
+    {% assign updates = site.data.news | sort: "month" | reverse %}
+    {% for update in updates %}
+      <li>
+        <time datetime="{{ update.month }}">{{ update.month | append: "-01" | date: "%b %Y" }}</time>
+        <div>{{ update.text | markdownify }}</div>
+      </li>
+    {% endfor %}
+  </ul>
+</section>

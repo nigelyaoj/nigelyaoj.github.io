@@ -22,7 +22,7 @@ repository               : "nigelyaoj/nigelyaoj.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile.jpg"
   name             : "Jian Yao"
   pronouns         : # example: "she/her"  
   bio              : "PhD researcher working on Reinforcement Learning and LLM Reasoning"

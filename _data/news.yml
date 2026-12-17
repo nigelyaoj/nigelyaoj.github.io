@@ -1,0 +1,19 @@
+- month: "2026-12"
+  text: >-
+    One first-author paper on using task vectors to coordinate multi-task RL for LLMs (Task Vectors in the Loop) was accepted to **ICLR 2027**. Many thanks to my coauthors!
+
+- month: "2026-09"
+  text: >-
+    One corresponding-author paper on improving medical reasoning through self-play with clinical case reports ([CasePlay](#2026-01-01-caseplay)) was accepted to **NeurIPS 2026**.
+
+- month: "2026-04"
+  text: >-
+    One first-author paper on trimming redundant steps in LLM reasoning ([SLAT](#2026-01-01-slat)) was accepted to **ICML 2026**.
+
+- month: "2025-09"
+  text: >-
+    One first-author paper on encouraging LLMs to explore diverse solutions ([Diversity-Aware Policy Optimization](#2025-05-29-diversity-aware-policy-optimization)) was accepted to **NeurIPS 2025** and selected for a **Spotlight** presentation!
+
+- month: "2025-08"
+  text: >-
+    Excited to start my research internship at [ByteDance Seed](#experience), focusing on reliable LLM evaluation and efficient reasoning.
