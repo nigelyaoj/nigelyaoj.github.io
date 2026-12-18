@@ -4,7 +4,7 @@
   dates: "Aug 2025 - Jan 2026"
   en:
     role: Research Intern · LLM Evaluation & Efficient Reasoning
-    supervision: "Supervised by Xiongcai Luo"
+    supervision: 'Supervised by <span class="supervisor-name">Xiongcai Luo</span>'
     description: >-
       Built LLM evaluation benchmarks and automated scoring pipelines, with statistical analysis to assess evaluation reliability.
       Developed SLAT to reduce chain-of-thought length by about 50% while maintaining comparable accuracy ([ICML 2026](#2026-01-01-slat)).

@@ -113,6 +113,7 @@ redirect_from:
   .experience-dates { color: var(--global-text-color-light, #6b7280); font-size: 0.78em; white-space: nowrap; }
   .page__content .experience-role { margin: 0.15rem 0 0; font-size: 0.85em; font-weight: 600; }
   .page__content .experience-supervision { margin: 0.2rem 0 0; font-size: 0.8em; color: var(--global-text-color-light, #6b7280); }
+  .experience-supervision .supervisor-name { color: var(--global-link-color); }
   .page__content .experience-description { margin-top: 0.5rem; font-size: 0.9em; line-height: 1.6; }
   .page__content .experience-description p { margin: 0; }
   @media (max-width: 480px) {
